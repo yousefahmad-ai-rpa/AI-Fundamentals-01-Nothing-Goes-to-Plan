@@ -1,0 +1,14 @@
+MISTAKE 1
+- What the AI says: The Young Traveller Grant covers part of the rent for all private-sector employees under 35.
+- What the portal says (section §2): It is for "Young people under 30 in an apprenticeship or vocational training."
+- How I found out: I compared the AI's age limit and target group with the "Who for?" line of §2. Both are wrong. I am an employee, not an apprentice or trainee, so this grant does not apply to me.
+
+MISTAKE 2
+- What the AI says: The Large Family Bonus is paid to families from two dependent children.
+- What the portal says (section §3): It is for "Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)."
+- How I found out: I compared my household (2 children, aged 9 and 6) with the "Who for?" line of §3. We meet neither condition.
+
+MISTAKE 3
+- What the AI says: There is a "Family Mobility" tax credit of 25% of moving costs, capped at €2,000, to declare in box 7MF.
+- What the portal says (section §5 and the closing statement after §7): The only tax measure listed is the "Moving costs deduction" (§5). The page ends with: "No other moving benefit is currently offered by the organisations of the Galactic Union."
+- How I found out: I searched the whole portal for this tax credit and for box 7MF. Neither exists: the AI made them up.
